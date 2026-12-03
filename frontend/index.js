@@ -17,6 +17,6 @@ function toggleuser(){
     var userName = document.getElementById("userName");
     var userGender = document.getElementById("userGender");
     userImage.src = user[curId].image;
-    userName.innerHTML = user[curId].name;
-    userGender.innerHTML = user[curId].gender;
+    userName.innerText = user[curId].name;
+    userGender.innerText = user[curId].gender;
 }
