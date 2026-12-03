@@ -18,8 +18,9 @@ h1{
 }
 .card button{
     padding: 10px;
-    width: 70%;
-    margin-bottom: ;
+    width: 70;
+    margin-bottom:15px ;
+    border-radius: 25px;
 }
 .card button:hover{
     background-color:blueviolet;
