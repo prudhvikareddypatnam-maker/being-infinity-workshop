@@ -26,3 +26,7 @@ h1{
     background-color:blueviolet;
     cursor: pointer;
 }
+.card button:active{
+    background-color:blue;
+    cursor: pointer;
+}
