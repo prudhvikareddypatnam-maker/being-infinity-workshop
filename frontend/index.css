@@ -27,9 +27,12 @@ h1{
     cursor: pointer;
 }
 .card button:active{
+    border-style: solid;
+    border-width: 50%;
     background-color:blue;
     cursor: pointer;
     padding: 10px;
+    margin-bottom:15px ;
     text-align: center;
     text-decoration: none;
     color: white;
