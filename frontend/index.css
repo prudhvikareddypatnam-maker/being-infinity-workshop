@@ -26,14 +26,20 @@ h1{
     background-color:blueviolet;
     cursor: pointer;
 }
-.card button:active{
+.navbar{
     border-style: solid;
-    border-width: 50%;
+    border-width: 2px;
     background-color:blue;
-    cursor: pointer;
     padding: 10px;
     margin-bottom:15px ;
     text-align: center;
+    
+}
+.navbar a{
+    padding: 10px;
     text-decoration: none;
-    color: white;
+    color: rgb(63, 26, 175);
+}
+.navbar a:hover{
+    color: rgb(23, 22, 22);
 }
