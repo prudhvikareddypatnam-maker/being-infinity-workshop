@@ -29,4 +29,8 @@ h1{
 .card button:active{
     background-color:blue;
     cursor: pointer;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
 }
